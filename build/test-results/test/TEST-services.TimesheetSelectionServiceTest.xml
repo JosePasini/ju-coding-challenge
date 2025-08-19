@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="services.TimesheetSelectionServiceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-08-19T21:50:03.561Z" hostname="Joses-MacBook-Pro.local" time="0.274">
+  <properties/>
+  <testcase name="testFairDistributionFromJson()" classname="services.TimesheetSelectionServiceTest" time="0.231"/>
+  <testcase name="testEqualDistributionMultipleAgencies()" classname="services.TimesheetSelectionServiceTest" time="0.017"/>
+  <testcase name="testNoisyNeighbourScenario()" classname="services.TimesheetSelectionServiceTest" time="0.021"/>
+  <testcase name="itAssertsTrue()" classname="services.TimesheetSelectionServiceTest" time="0.001"/>
+  <system-out><![CDATA[Agency 1 has 5 timesheets
+Agency 2 has 5 timesheets
+Agency 3 has 5 timesheets
+Agency 4 has 5 timesheets
+Agency 5 has 5 timesheets
+Agency 6 has 5 timesheets
+Agency 7 has 5 timesheets
+Agency 8 has 5 timesheets
+Agency 9 has 5 timesheets
+Agency 10 has 5 timesheets
+Agency 11 has 5 timesheets
+Agency 12 has 5 timesheets
+Agency 13 has 5 timesheets
+Agency 14 has 5 timesheets
+Agency 15 has 5 timesheets
+Agency 16 has 5 timesheets
+Agency 17 has 5 timesheets
+Agency 18 has 5 timesheets
+Agency 19 has 5 timesheets
+Agency 20 has 5 timesheets
+Agency 21 has 5 timesheets
+Agency 22 has 5 timesheets
+Agency 23 has 5 timesheets
+Agency 24 has 5 timesheets
+Agency 25 has 5 timesheets
+Agency 26 has 5 timesheets
+Agency 27 has 5 timesheets
+Agency 28 has 5 timesheets
+Agency 29 has 5 timesheets
+Agency 30 has 5 timesheets
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
